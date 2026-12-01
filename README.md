@@ -2,6 +2,10 @@
 
 **K5 L3 · Track 4 · Day 17 · Bài nộp cá nhân.** Xem [checkpoint](CHECKPOINTS.md), [quy tắc làm bài](RULES.md), [hướng dẫn nộp](SUBMISSION.md) và [rubric](RUBRIC.md).
 
+**Học viên:** Phạm Duy Thành · **MSSV:** 2A202604075.
+
+**Bài làm:** [Báo cáo](report.md) · [Kết quả thực nghiệm](results.csv) · [Bonus diffusion](diffusion_report.md).
+
 Bạn sẽ tự viết perceptron nhiều lớp (MLP) và mạng tích chập (CNN) để phân loại chữ số viết tay trong MNIST. So sánh các cấu hình trên tập validation (val), chạy lại cấu hình đã chọn qua ba seed rồi nộp mã, CSV và báo cáo.
 
 ![Luồng làm bài từ MLP và CNN đến cải tiến, kèm bước diffusion tùy chọn](docs/img/path.png)
